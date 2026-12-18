@@ -1,11 +1,16 @@
 title: "Christian Sanchez"
-#email: ""
-description: "Software Engineer | PhD in Electronics | Passionate about Real Time and Embedded Systems"
-baseurl: "" 
-url: "https://www.christiansanchez.de" 
+description: "Embedded software developer with a PhD in electronics, interested in real-time systems, research, and the connection between hardware and software."
+baseurl: ""
+url: "https://www.christiansanchez.de"
 github_username: christiansanchezde
 linkedin_username: christiansanchezde
-#scholar_url: ""
-
 # Build settings
 markdown: kramdown
+exclude:
+  - AGENTS.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - tests

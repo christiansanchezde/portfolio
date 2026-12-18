@@ -1,99 +1,145 @@
 ---
 layout: default
+title: Embedded Software Developer
+description: "Christian Sanchez is an embedded software developer with a PhD in electronics and a background in research, real-time systems, and hardware."
 ---
 
-## About Me
-I’ve always believed that real innovation starts with understanding the "why" behind a system. My background in research taught me how to ask the right questions, while my experience as an engineer taught me how to build practical, reliable answers.
-
-I have a particular affinity for hardware-level challenges and a deep respect for legacy code. I see older systems as a masterclass in engineering logic. There is so much to learn from the way things were built to last, and those lessons help me create more resilient solutions for the future. I’m at my best in teams where communication is treated as a core tool and where trust is the foundation for everything we build together.
-
-## Technical Skills
-### Programming & Software Development
-<div class="skill-tags">
-<span class="skill-tag">C/C++</span>
-<span class="skill-tag">Python</span>
-<span class="skill-tag">C# / .NET</span>
-<span class="skill-tag">ST (IEC 61131-3)</span>
-<span class="skill-tag">Matlab</span>
-<span class="skill-tag">SQL</span>
-<span class="skill-tag">Git</span>
-<span class="skill-tag">Gitlab</span>
-<span class="skill-tag">CMake</span>
-<span class="skill-tag">CI/CD</span>
-</div>
-
-### Embedded & Industrial Systems
-<div class="skill-tags">
-<span class="skill-tag">Embedded Linux</span>
-<span class="skill-tag">RTOS</span>
-<span class="skill-tag">Yocto Project</span>
-<span class="skill-tag">PLC (Beckhoff)</span>
-<span class="skill-tag">ACS Motion Control</span>
-<span class="skill-tag">VHDL</span>
-<span class="skill-tag">Real-Time Systems</span>
-<span class="skill-tag">Edge AI</span>
-<span class="skill-tag">Edge Computingh</span>
-<span class="skill-tag">LabVIEW</span>
-</div>
-
-### Hardware Engineering & Analysis
-<div class="skill-tags">
-<span class="skill-tag">Analog/Digital Design</span>
-<span class="skill-tag">Schematic Analysis</span>
-<span class="skill-tag">Eagle</span>
-<span class="skill-tag">LTSpice</span>
-<span class="skill-tag">Eplan</span>
-<span class="skill-tag">Oscilloscopes & Logic Analyzers</span>
-</div>
-
-### Frameworks & UI
-<div class="skill-tags">
-<span class="skill-tag">Qt</span>
-<span class="skill-tag">WPF / MVVM</span>
-<span class="skill-tag">MFC</span>
-<span class="skill-tag">MAUI</span>
-</div>
-
-### Systems & Research Methodology
-<div class="skill-tags">
-<span class="skill-tag">Control Theory</span>
-<span class="skill-tag">Systems Engineering</span>
-<span class="skill-tag">Requirements Engineering</span>
-<span class="skill-tag">Data Analysis</span>
-<span class="skill-tag">R&D Methodology</span>
-</div>
-
-## Soft Skills
-<div class="skill-tags">
-  <span class="skill-tag">End-to-End Ownership</span>
-  <span class="skill-tag">Interdisciplinary Collaboration</span>
-  <span class="skill-tag">Complex Problem Solving</span>
-  <span class="skill-tag">Technical Communication</span>
-  <span class="skill-tag">Constructive Feedback</span>
-</div>
-
-## Selected Publications & Thesis
-{% for pub in site.data.publications %}
-<div class="pub-item">
-    <a href="{{ pub.url }}" class="pub-title" target="_blank">{{ pub.title }}</a>
-    <span class="pub-meta">
-        {{ pub.type }} | {{ pub.context }}, {{ pub.year }}
-    </span>
-</div>
-{% endfor %}
-
-## Personal Projects
-<div class="project-grid">
-{% for project in site.data.projects %}
-    <div class="project-card">
-        <h3>{{ project.name }}</h3>
-        <p>{{ project.description }}</p>
-        <div class="skill-tags" style="margin-bottom: 0.8rem;">
-            {% for tag in project.tags %}
-            <span class="skill-tag" style="background: #21262d;">{{ tag }}</span>
-            {% endfor %}
+<section class="hero" aria-labelledby="hero-title">
+    <div class="hero-layout">
+        <div class="hero-intro">
+            <p class="eyebrow">Embedded software developer · PhD in electronics</p>
+            <h1 id="hero-title">Thoughtful software, close to the hardware.</h1>
+            <p class="hero-text">I’m an embedded software developer with a PhD in electronics, based in Germany. My recent work includes TI DSPs and real-time systems, building on a background in electronics, research and embedded development. Personal projects give me space to follow my curiosity across hardware and software.</p>
+            <div class="hero-actions">
+                <a class="button" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="#about">A little about me <span aria-hidden="true">↓</span></a>
+            </div>
+            <ul class="hero-topics" aria-label="Areas of interest">
+                <li>Embedded software</li>
+                <li>Electronics</li>
+                <li>Research</li>
+            </ul>
         </div>
-        <a href="{{ project.url }}" class="project-link" target="_blank">View on GitHub &rarr;</a>
+
+        <aside class="hero-aside" aria-label="Professional focus">
+            <img src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Christian Sanchez" width="608" height="609">
+            <div class="aside-content">
+                <p class="eyebrow">Current focus</p>
+                <p class="aside-title">Software, electronics and the systems between them.</p>
+                <p class="aside-copy">Based in Germany. Exploring how systems are built, maintained and improved.</p>
+            </div>
+        </aside>
     </div>
-{% endfor %}
-</div>
+</section>
+
+<section class="content-section projects-section" id="projects" aria-labelledby="projects-title">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">01 / Personal projects</p>
+            <h2 id="projects-title">Curiosity, in practice.</h2>
+        </div>
+        <p class="section-description">A selection of things I’ve built to explore ideas, learn new tools and enjoy the process.</p>
+    </div>
+
+    <div class="project-grid">
+        {% for project in site.data.projects %}
+        <article class="project-card">
+            <div class="project-top" aria-hidden="true">
+                <span>0{{ forloop.index }}</span>
+                <span class="project-arrow">↗</span>
+            </div>
+            <h3>{{ project.name | escape }}</h3>
+            <p>{{ project.description | escape }}</p>
+            <div class="project-bottom">
+                <span>{{ project.tags | join: ' · ' | escape }}</span>
+                <a href="{{ project.url | escape }}" aria-label="View {{ project.name | escape }} on GitHub">View project <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="content-section about-section" id="about" aria-labelledby="about-title">
+    <div class="about-grid">
+        <div>
+            <p class="eyebrow">02 / About</p>
+            <h2 id="about-title">A little more about me.</h2>
+        </div>
+
+        <div class="about-copy">
+            <p>My background spans hardware and software. I’ve developed bare-metal software for NXP microcontrollers, worked on real-time systems using Beckhoff PLCs, and developed hardware and software for research, including during my PhD. Research remains part of how I work: investigating questions, analysing data and testing ideas.</p>
+            <p>More recently, my focus has been on software, including applications for TI DSPs, RTOS-based systems, maintaining MFC software and C# development. I’ve used Linux before and am now deepening my experience with embedded Linux and Yocto while exploring device platforms.</p>
+            <p>I enjoy exchanging ideas across disciplines and understanding how software decisions connect to the underlying hardware.</p>
+        </div>
+
+        <div class="focus-list" aria-label="Areas of experience">
+            <div>
+                <h3>Recent work</h3>
+                <p>TI DSPs, RTOS-based systems, C++, C# and MFC.</p>
+            </div>
+            <div>
+                <h3>Embedded foundations</h3>
+                <p>NXP microcontrollers, bare-metal development and real-time work with Beckhoff PLCs.</p>
+            </div>
+            <div>
+                <h3>Continuing to explore</h3>
+                <p>Embedded Linux and Yocto, Python projects and learning Rust.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% assign publications = site.data.publications | sort: 'year' | reverse %}
+<section class="content-section research-section" id="research" aria-labelledby="research-title">
+    <div class="research-grid">
+        <div>
+            <p class="eyebrow">03 / Research</p>
+            <h2 id="research-title">Questions worth exploring.</h2>
+            <p class="section-description research-intro">My doctoral research focused on optical communication for space applications.</p>
+        </div>
+
+        <div>
+            <ul class="publication-list">
+                {% for publication in publications limit: 3 %}
+                <li>
+                    <span class="publication-year">{{ publication.year | escape }}</span>
+                    <div>
+                        <a href="{{ publication.url | escape }}">{{ publication.title | strip | escape }} <span aria-hidden="true">↗</span></a>
+                        <span class="publication-meta">{{ publication.type | escape }} · {{ publication.context | escape }}</span>
+                    </div>
+                </li>
+                {% endfor %}
+            </ul>
+
+            {% if publications.size > 3 %}
+            <details class="earlier-publications">
+                <summary>Earlier publications and thesis</summary>
+                <ul class="publication-list">
+                    {% for publication in publications offset: 3 %}
+                    <li>
+                        <span class="publication-year">{{ publication.year | escape }}</span>
+                        <div>
+                            <a href="{{ publication.url | escape }}">{{ publication.title | strip | escape }} <span aria-hidden="true">↗</span></a>
+                            <span class="publication-meta">{{ publication.type | escape }} · {{ publication.context | escape }}</span>
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </details>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+<section class="content-section sharing-section" aria-labelledby="sharing-title">
+    <div class="sharing-grid">
+        <div>
+            <p class="eyebrow">04 / Working together</p>
+            <h2 id="sharing-title">Learning is better shared.</h2>
+        </div>
+        <div class="sharing-copy">
+            <p>Sharing knowledge has been part of my work since my studies, when I supported teaching in analog electronics and taught LabVIEW during my master’s studies in measurement and instrumentation. More recently, I’ve given workshops on topics including Python data analysis, WPF and MVVM, motion control, Yocto and AI-assisted development.</p>
+            <p>I find AI useful for exploring ideas and developing software. For systems that need to last, I also value careful technical decisions, testing and maintainability.</p>
+        </div>
+    </div>
+</section>

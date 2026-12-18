@@ -1,59 +1,54 @@
-# R&D Engineer Portfolio
+# Engineering portfolio
 
-A minimalist, dark-mode portfolio theme built for Software Engineers and Researchers. This site is built using **Jekyll** and hosted on **GitHub Pages**.
+![Jekyll: static site](.github/badges/jekyll.svg)
+![GitHub Pages: hosted](.github/badges/github-pages.svg)
+[![Copyright: all rights reserved](.github/badges/all-rights-reserved.svg)](LICENSE)
 
-It features a custom CSS Grid layout, overriding the default Jekyll 'Architect' theme to provide a modern, sidebar-based navigation and a "Terminal/IDE" aesthetic.
+A lightweight Jekyll portfolio for embedded software, electronics, research
+and personal projects. The site is hosted on GitHub Pages.
 
-## 🚀 Tech Stack
+## Project structure
 
-*   **Static Site Generator:** Jekyll
-*   **Templating:** Liquid
-*   **Styling:** CSS3 (Grid, Flexbox, CSS Variables)
-*   **Font:** Inter (Body) & JetBrains Mono (Headers/Code)
-*   **Data Management:** YAML (`_data/projects.yml`)
+- `index.md`: homepage content and section structure.
+- `_data/projects.yml`: project descriptions, technologies and links.
+- `_data/publications.yml`: theses and publications.
+- `_layouts/default.html`: shared layout, navigation and footer.
+- `assets/css/main.css`: responsive styling.
+- `assets/images/`: profile images.
+- `_config.yml`: site settings and build exclusions.
+- `privacy.md`: privacy information.
+- `LICENSE` and `rights.md`: the rights notice and its website page.
 
-## 📂 Project Structure
+## Local development
 
-*   `_data/projects.yml`: Centralized list of projects (Name, Description, Tech Stack, URL).
-*   `_layouts/default.html`: The main HTML skeleton implementing the sidebar layout.
-*   `assets/css/style.css`: Custom dark mode styling and responsive overrides.
-*   `index.md`: The main content page (About, Skills, Publications).
+With Ruby and Jekyll installed, run the following commands from the repository
+root:
 
-## 🛠 Local Development
+```bash
+jekyll build
+jekyll serve
+```
 
-You can run this site locally using either Ruby or Docker.
+The development server displays its local address in the terminal. The build
+output in `_site/` and Jekyll's local cache are ignored by Git.
 
-### Option 1: Native Ruby (Standard)
+After building, run the standard-library checks with:
 
-1.  **Prerequisites:** Ensure you have Ruby and Bundler installed.
-2.  **Install dependencies:**
-    ```bash
-    bundle install
-    ```
-3.  **Serve the site:**
-    ```bash
-    bundle exec jekyll serve
-    ```
-4.  Open `http://localhost:4000` in your browser.
+```bash
+python3 -m unittest discover -s tests -v
+```
 
-### Option 2: Docker (Cleanest Method)
+## Updating content
 
-If you don't want to install Ruby on your machine, you can run the site in a container.
+Edit the data files to update projects or publications; the homepage renders
+them automatically. Keep project descriptions factual and distinguish
+completed work from ideas still being explored. Review text and images for
+private or sensitive information before publishing.
 
-1.  **Run the command:**
-    ```bash
-    docker run --rm \
-      --volume="$PWD:/srv/jekyll" \
-      -p 4000:4000 \
-      jekyll/jekyll \
-      jekyll serve
-    ```
-    *(**Windows Users:** If using PowerShell, replace `$PWD` with `${PWD}`)*.
+## Rights and reuse
 
-2.  Open `http://localhost:4000` in your browser.
-
-## 🎨 Customization
-
-1.  **Profile Info:** Edit `_config.yml` to change your name, email, and social links.
-2.  **Projects:** Add or remove entries in `_data/projects.yml`.
-3.  **Content:** Edit `index.md` to update your Bio, Skills, or Publications.
+The portfolio's original content, photographs, design and source code are
+**all rights reserved**. Viewing the published site is permitted; other reuse
+requires prior written permission, subject to applicable law and platform
+terms. See [LICENSE](LICENSE) for the full notice. Linked publications and
+third-party materials may have their own rights or licenses.
