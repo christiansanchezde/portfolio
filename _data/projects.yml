@@ -1,20 +1,20 @@
-- name: "Pi Jukebox"
-  description: "What began as a vibe-coded music player for my children evolved into a lesson in industrial-grade reliability. To move beyond manual scripts and SD backups, I migrated the entire stack to The Yocto Project, transforming a hobbyist prototype into a fully reproducible, hardened embedded Linux appliance."
-  tags: ["Python", "YOCTO", "kas", "RFID"]
+- name: "Pi Jukebox · Yocto Image"
+  description: "An RFID music player and a Yocto-based embedded Linux image, built to explore a reproducible approach to device software."
+  tags: ["Python", "Yocto", "kas", "RFID"]
   url: "https://github.com/christiansanchezde/pi-jukebox-os"
 
 - name: "Edge Sentinel OS"
-  description: "An edge AI IoT platform built for the Orange Pi 4 Pro. It features a test-driven C++23 architecture with a custom Hardware Abstraction Layer (HAL) for sensor data acquisition, local SQLite storage, and utilizes the onboard Rockchip NPU for real-time environmental anomaly detection. Includes a Python-based web dashboard for data visualization."
-  tags: ["C++23", "Edge AI", "CMake", "TDD (Google Test)", "IoT", "Linux", "Python"]
+  description: "A personal project exploring sensor data, C++, embedded Linux and edge AI on an Orange Pi."
+  tags: ["C++", "Embedded Linux", "Edge AI", "Python"]
   url: "https://github.com/christiansanchezde/edge-sentinel-os"
 
-- name: "Pi Jukebox (Upgraded)"
-  description: "Originally hardened into a Yocto image, the transition to Debian 13 and Kernel 6.12+ required a complete architectural shift to handle modern Linux GPIO standards. I refactored the entire hardware stack to abandon legacy libraries in favor of gpiozero, implemented strict host/target Python virtual environments, and built an automated VS Code rsync deployment pipeline, proving that appliance-level stability can be achieved on a standard OS."
-  tags: ["Python", "Linux", "gpiozero", "Systemd", "RFID"]
+- name: "Pi Jukebox · Application"
+  description: "A Debian-based version of the jukebox application, exploring modern GPIO support and a maintainable deployment workflow."
+  tags: ["Python", "Linux", "gpiozero", "RFID"]
   url: "https://github.com/christiansanchezde/pi-jukebox-app"
 
 - name: "MealPlan"
-  description: "A cross-platform mobile and desktop application built with .NET MAUI to streamline household logistics. It leverages a unified codebase to manage weekly nutritional planning and automated shopping list generation, focusing on clean UI/UX and efficient data persistence."
-  tags: ["MAUI", ".NET", "MVVM", "SQLite"]
+  description: "A cross-platform meal-planning application built with .NET MAUI, MVVM and SQLite."
+  tags: [".NET MAUI", "MVVM", "SQLite"]
   url: "https://github.com/christiansanchezde/MealPlan"
 
