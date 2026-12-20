@@ -8,16 +8,19 @@ description: "Christian Sanchez is an embedded software developer with a PhD in 
     <div class="hero-layout">
         <div class="hero-intro">
             <p class="eyebrow">Embedded software developer · PhD in electronics</p>
-            <h1 id="hero-title">Thoughtful software, close to the hardware.</h1>
-            <p class="hero-text">I’m an embedded software developer with a PhD in electronics, based in Germany. My recent work includes TI DSPs and real-time systems, building on a background in electronics, research and embedded development. Personal projects give me space to follow my curiosity across hardware and software.</p>
+            <h1 id="hero-title">Embedded software and real-time systems.</h1>
+            <p class="hero-text">I’m an embedded software developer with a PhD in electronics, based in Germany. I develop software close to hardware, but i also enjox high levele as personal intereset (altough sometimes is handy to help myself and others test the embedded devices I program); I still ahve certain impulso for reasearsch, I like innovation and I liek to communicate ideas when i think they are worth tryoing out: I also enjoy teaching and showing other colleagues when i get to know about other technologies or improvements taht help organizations move forwared and make impact in the business. But one has only so much time, so i try to have some Personal projects to explore ideas and learn new tools.</p>
             <div class="hero-actions">
-                <a class="button" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
-                <a class="text-link" href="#about">A little about me <span aria-hidden="true">↓</span></a>
+                <a class="button" href="#projects">View projects <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="#about">About me <span aria-hidden="true">↓</span></a>
             </div>
             <ul class="hero-topics" aria-label="Areas of interest">
-                <li>Embedded software</li>
+                <li>Software Development</li>
+                <li>Embedded Systems</li>
+                <li>Platform Architecture</li>
                 <li>Electronics</li>
                 <li>Research</li>
+                <li>Data Analysis</li>
             </ul>
         </div>
 
@@ -25,8 +28,8 @@ description: "Christian Sanchez is an embedded software developer with a PhD in 
             <img src="{{ '/assets/images/profile.jpg' | relative_url }}" alt="Christian Sanchez" width="608" height="609">
             <div class="aside-content">
                 <p class="eyebrow">Current focus</p>
-                <p class="aside-title">Software, electronics and the systems between them.</p>
-                <p class="aside-copy">Based in Germany. Exploring how systems are built, maintained and improved.</p>
+                <p class="aside-title">Real-time systems and embedded Linux.</p>
+                <p class="aside-copy">TI DSPs and RTOS-based software. Deepening my experience with embedded Linux and Yocto.(Learning RUST...)</p>
             </div>
         </aside>
     </div>
@@ -63,13 +66,13 @@ description: "Christian Sanchez is an embedded software developer with a PhD in 
     <div class="about-grid">
         <div>
             <p class="eyebrow">02 / About</p>
-            <h2 id="about-title">A little more about me.</h2>
+            <h2 id="about-title">Background and experience.</h2>
         </div>
 
         <div class="about-copy">
-            <p>My background spans hardware and software. I’ve developed bare-metal software for NXP microcontrollers, worked on real-time systems using Beckhoff PLCs, and developed hardware and software for research, including during my PhD. Research remains part of how I work: investigating questions, analysing data and testing ideas.</p>
-            <p>More recently, my focus has been on software, including applications for TI DSPs, RTOS-based systems, maintaining MFC software and C# development. I’ve used Linux before and am now deepening my experience with embedded Linux and Yocto while exploring device platforms.</p>
-            <p>I enjoy exchanging ideas across disciplines and understanding how software decisions connect to the underlying hardware.</p>
+            <p>My background spans hardware and software. I’ve developed bare-metal software for NXP microcontrollers and small robots and devieces, worked on real-time systems using Beckhoff PLCs for ultra high precision machines (µm accuracy), and developed hardware and software for research, including during my PhD. Research remains part of how I work: investigating questions, analysing data and testing ideas.</p>
+            <p>More recently, my focus has been on software, including applications for TI DSPs, RTOS-based systems, maintaining MFC software and C# development (WPF). I’ve used Linux for years and am now deepening my experience with embedded Linux and Yocto while exploring device platforms.</p>
+            <p>I enjoy working with colleagues across software, hardware, systems engineering and more. When a problem is unfamiliar, I ask questions, test assumptions and learn from others. I like connecting with other people, sometime in interdischiplinary work is where the best ideas come out.</p>
         </div>
 
         <div class="focus-list" aria-label="Areas of experience">
@@ -94,7 +97,7 @@ description: "Christian Sanchez is an embedded software developer with a PhD in 
     <div class="research-grid">
         <div>
             <p class="eyebrow">03 / Research</p>
-            <h2 id="research-title">Questions worth exploring.</h2>
+            <h2 id="research-title">Research and publications.</h2>
             <p class="section-description research-intro">My doctoral research focused on optical communication for space applications.</p>
         </div>
 
@@ -135,7 +138,7 @@ description: "Christian Sanchez is an embedded software developer with a PhD in 
     <div class="sharing-grid">
         <div>
             <p class="eyebrow">04 / Working together</p>
-            <h2 id="sharing-title">Learning is better shared.</h2>
+            <h2 id="sharing-title">Teaching and knowledge sharing.</h2>
         </div>
         <div class="sharing-copy">
             <p>Sharing knowledge has been part of my work since my studies, when I supported teaching in analog electronics and taught LabVIEW during my master’s studies in measurement and instrumentation. More recently, I’ve given workshops on topics including Python data analysis, WPF and MVVM, motion control, Yocto and AI-assisted development.</p>

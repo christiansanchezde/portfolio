@@ -80,6 +80,20 @@ class BuiltSiteTests(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertIn(text, self.home.html)
 
+    def test_profile_copy_describes_work_and_continued_learning(self):
+        self.assertIn(
+            '<h1 id="hero-title">Embedded software and real-time systems.</h1>',
+            self.home.html,
+        )
+        for text in (
+            "I develop real-time software for TI DSPs",
+            "I’ve used Linux for years",
+            "When a problem is unfamiliar, I ask questions, test assumptions and learn from others.",
+        ):
+            with self.subTest(text=text):
+                self.assertIn(text, self.home.html)
+        self.assertNotIn("Thoughtful software", self.home.html)
+
     def test_local_links_images_and_anchors_resolve(self):
         for route, page in (
             (f"{BASEURL}/", self.home),
